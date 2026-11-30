@@ -113,6 +113,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .nav a { padding: 10px 12px; border-radius: 8px; color: var(--navy); font-weight: 600; font-size: 15px; text-decoration: none; }
 .nav a:hover { background: var(--tint); }
+.nav a[aria-current="page"] { color: var(--cta); background: var(--orange-soft); }
 .header-actions { display: flex; align-items: center; gap: 14px; flex: none; }
 .header-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font-weight: 800; font-size: 17px; text-decoration: none; white-space: nowrap; }
 .header-phone .icon { color: var(--cta); }
@@ -217,7 +218,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .about-faq { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 48px; align-items: start; }
 .person { padding: 32px; border-radius: var(--radius); background: var(--tint); }
 .person-head { display: flex; align-items: center; gap: 16px; }
-.avatar { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--navy); color: var(--on-dark); font-weight: 800; font-size: 22px; letter-spacing: -.02em; flex: none; }
+.avatar { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--navy); color: var(--on-dark); font-weight: 800; font-size: 22px; letter-spacing: -.02em; flex: none; object-fit: cover; }
 .person h2 { font-size: 24px; font-weight: 800; }
 .person-role { color: var(--muted); font-size: 14.5px; }
 .person > p { margin-top: 18px; color: var(--ink); }

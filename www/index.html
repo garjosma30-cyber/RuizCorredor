@@ -57,11 +57,12 @@
     <meta name="theme-color" content="#ffffff">
     <link rel="icon" href="assets/gc-icon.svg" type="image/svg+xml">
     <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="portada.css?v=20261121-1">
+    <link rel="stylesheet" href="web.css?v=20261130-1">
     <script src="cookie-notice.js?v=20261005-1" defer></script>
-    <script src="portada.js?v=20261121-1" defer></script>
+    <script src="web.js?v=20261130-1" defer></script>
   </head>
   <body>
+    <!-- comun:iconos:inicio -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
       <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/><path d="M7.6 12.6h2.3l1.3-2.2 1.8 4 1.2-1.8h2.2"/></symbol>
       <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="16" r="4"/><path d="M11 13l9-9M16 8l3 3M18.5 5.5 20.5 7.5"/></symbol>
@@ -85,7 +86,9 @@
       <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></symbol>
       <symbol id="i-logo" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#142b4a"/><path d="M12.5 19.5 24 11l11.5 8.5" fill="none" stroke="#f39a4f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><text x="24" y="37.5" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="16.5" letter-spacing="-.4" fill="#ffffff">GC</text></symbol>
     </svg>
+    <!-- comun:iconos:fin -->
 
+    <!-- comun:cabecera:inicio -->
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <div class="topbar">
@@ -116,10 +119,11 @@
         </nav>
         <div class="header-actions">
           <a class="header-phone" href="tel:+34613377062"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>613 377 062</a>
-          <a class="btn btn-cta" href="#propuesta">Pide tu propuesta</a>
+          <a class="btn btn-cta" href="index.html#propuesta">Pide tu propuesta</a>
         </div>
       </div>
     </header>
+    <!-- comun:cabecera:fin -->
 
     <main id="contenido">
       <section class="hero" aria-labelledby="titulo-inicio">
@@ -278,7 +282,7 @@
         <div class="wrap about-faq">
           <div class="person">
             <div class="person-head">
-              <span class="avatar" aria-hidden="true">JG</span>
+              <img class="avatar" src="assets/jose-garcia-avatar.webp" alt="José M. García Ruiz" width="64" height="64" loading="lazy" decoding="async">
               <div>
                 <h2>José M. García Ruiz</h2>
                 <p class="person-role">Corredor de seguros y titular de García Corredor</p>
@@ -325,6 +329,7 @@
       </section>
     </main>
 
+    <!-- comun:pie:inicio -->
     <footer class="footer">
       <div class="wrap">
         <div class="footer-grid">
@@ -381,5 +386,6 @@
       <a class="btn btn-ghost" href="tel:+34613377062"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Llamar</a>
       <a class="btn btn-wa" href="https://wa.me/34613377062"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
     </div>
+    <!-- comun:pie:fin -->
   </body>
 </html>

@@ -31,16 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://garciacorredor.com/servicios-complementarios.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://garciacorredor.com/presupuesto.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://garciacorredor.com/contacto.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
